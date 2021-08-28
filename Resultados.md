@@ -1,1 +1,1 @@
-dd
+En la siguiente imagen se aprecia el resultado de la integral definida en el rango de 1 a 2, resuelta con 170 threads en un tiempo de ejecución de 0.154 segundos.
