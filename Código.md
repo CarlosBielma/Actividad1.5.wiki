@@ -45,6 +45,6 @@ Finalmente se detiene el reloj de ejecución se hace la diferencia para obtener 
     const double endTime = omp_get_wtime();
     tiempo=t2-t1;
     printf("resultado = (%lf\n",pi);
-    printf("tomo (%lf) segundos\n",(endTime - startTime)); //Se imprime el tiempo de ejeccución
+    printf("tomo (%lf) segundos\n",(endTime - startTime)); //Se imprime el tiempo de ejecución
 }
 ```
